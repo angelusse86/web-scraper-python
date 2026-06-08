@@ -1,0 +1,8 @@
+import csv
+
+with open("resultats.csv", "w", newline="", encoding="utf-8") as fichier:
+    writer = csv.writer(fichier)
+    writer.writerow(["Titre"])
+    writer.writerow([soup.title.string])
+
+print("CSV créé.")
